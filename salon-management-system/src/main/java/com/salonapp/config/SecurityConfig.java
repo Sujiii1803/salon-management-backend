@@ -19,7 +19,7 @@ public class SecurityConfig {
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/auth/**").permitAll()
-                        .anyRequest().permitAll() // 🔥 TEMPORARY FOR DEVELOPMENT
+                        .anyRequest().permitAll()
                 )
                 .formLogin(login -> login.disable())
                 .httpBasic(basic -> basic.disable());
